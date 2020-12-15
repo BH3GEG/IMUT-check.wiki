@@ -1,6 +1,6 @@
 # 前期准备
 1. 你需要一个腾讯云的账号，没有的话注册一下，[https://cloud.tencent.com](https://cloud.tencent.com)，本项目不会涉及到任何付费的服务，放心注册，不用担心腾讯坑你钱，给的免费额度，绝对用不完。
-2. （可选）如果你需要推送服务，去注册一下Server酱，绑定微信。
+2. （可选）如果你需要推送服务，去注册一下Server酱[http://sc.ftqq.com](http://sc.ftqq.com)，绑定微信。
 
 ***
 
