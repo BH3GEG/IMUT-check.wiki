@@ -32,4 +32,5 @@
 ![](https://s3.ax1x.com/2020/12/15/rM2QgI.png)
 ## 效果展示，教师端展示
 ![](https://s3.ax1x.com/2020/12/15/rM20vq.png)
+
 到此，自动打卡就完美的配置在腾讯云函数上了，如果有配置或者使用上的问题，欢迎提[Issues](https://github.com/li14300/IMUT-check/issues)，或者邮箱联系 dapeng@imut.xyz
