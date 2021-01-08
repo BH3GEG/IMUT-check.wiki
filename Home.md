@@ -12,6 +12,7 @@
 3. 打开腾讯云函数，创建一个函数服务，[https://console.cloud.tencent.com/scf/list-create?rid=4&ns=default](https://console.cloud.tencent.com/scf/list-create?rid=4&ns=default)，选择“Python3.6，空白函数”
 ![](https://s3.ax1x.com/2020/12/15/rMsjFs.png)
 4. 上传代码，确保环境为python 3.6，执行方法改为：check.check_start，提交方式一定要选本地文件夹，然后上传刚刚解压的文件夹，完了后点击下面的高级设置。
+如果要使用校外打卡，请将执行方法设置为：check_out.check_start
 ![](https://s3.ax1x.com/2020/12/15/rMyN1P.png)
 5. 高级设置，选择128M内存，超时100s，环境和变量添加"TZ""Asia/Shanghai",选择刚刚上传的“层”，最后完成即可
 ![](https://s3.ax1x.com/2020/12/15/rM65Kf.png)
